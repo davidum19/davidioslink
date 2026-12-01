@@ -419,6 +419,15 @@ header::after {
     inset 0 1px 0 rgba(255, 255, 255, 0.7);
 }
 
+.badge-secret-store {
+  background: #a50027;
+  color: #fff;
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.42),
+    0 8px 24px rgba(229, 9, 63, 0.48),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
 .link-item[href^="itms-services"],
 .link-item[href^="go.html"],
 .link-item[href*="loadly.io"],
