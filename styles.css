@@ -439,6 +439,16 @@ header::after {
     inset 0 1px 0 rgba(255, 255, 255, 0.45);
 }
 
+.badge-top {
+  background: linear-gradient(135deg, #fff4b0, #f4b400 58%, #d88700);
+  color: #281900;
+  box-shadow:
+    0 0 0 1px rgba(255, 244, 176, 0.72),
+    0 0 18px rgba(255, 190, 24, 0.62),
+    0 8px 24px rgba(190, 119, 0, 0.38),
+    inset 0 1px 0 rgba(255, 255, 255, 0.78);
+}
+
 .link-item[href^="itms-services"],
 .link-item[href^="go.html"],
 .link-item[href*="loadly.io"],
